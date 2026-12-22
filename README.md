@@ -141,6 +141,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Marly Studio](https://marly.studio/)**: Turns Twitch, Kick, and TikTok stream VODs into captioned vertical Shorts with AI highlight detection.
 - **[OpusClip](https://www.opus.pro/)**: Extracts viral short clips from long-form videos.
 - **[Pika](https://pika.art/)**: Idea-to-video platform with viral effects and quick edits.
+- **[Plancia](https://plancia.io/)**: Turns a written request into a narrated social video with captions, and dubs videos into 6 languages with optional lip sync, pay per use.
 - **[Runway](https://runwayml.com/)**: AI video generation and editing with inpainting and motion tracking.
 - **[shortshort](https://www.shortshort.io/)**: Turns one long talk, podcast, or course into vertical 9:16 shorts with word-by-word captions.
 - **[Sora](https://sora.com/)**: OpenAI's text-to-video model for high-quality, realistic clips.
